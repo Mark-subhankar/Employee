@@ -1,0 +1,11 @@
+Assignment:
+Create a backend project using either NestJS or Node/ExpressJS.
+Create an employee schema with fields (id, name, email, phone, salary, password, date).
+Implement the following APIs for managing employees:
+	- Create an employee
+	- Update employee details
+	- Delete an employee
+	- Retrieve details of a specific employee
+	- List employees with pagination
+4. Create a login API that generates a token with a 1-hour expiration time and sends it to the frontend along with the employee details.
+	Use any database, MySQL or MongoDB.
